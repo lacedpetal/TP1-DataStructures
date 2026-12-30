@@ -18,5 +18,8 @@ java Main
 ```
 
 ## Hasil Eksekusi
-![Hasil eksekusi 1](screenshots/hasil-1.png)
-![Hasil eksekusi 2](screenshots/hasil-2.png)
+![Hasil eksekusi 1](hasil-1.png)
+
+![Hasil eksekusi 2](hasil-2.png)
+
+![Hasil eksekusi 3](hasil-3.png)
